@@ -9,3 +9,4 @@ la Action arma todas las páginas y las publica en `https://demos.evofrontier.co
 - `src/`, `build.mjs`, `apply-catalogo.mjs` vienen de `waas-template`; si cambia la plantilla, copiá esos archivos acá.
 
 Este repositorio es público (Pages gratis): no guardar nada privado de clientes.
+
