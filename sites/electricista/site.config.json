@@ -1,0 +1,50 @@
+{
+  "estado": "activo",
+  "modo": "demo",
+  "pack": "profesional",
+  "negocio": {
+    "nombre": "Voltio Sur Electricidad",
+    "rubro": "Electricista matriculado",
+    "zona": "Zona Sur GBA",
+    "descripcion": "Instalaciones, reparaciones y urgencias eléctricas para casas, locales y consorcios. Te decimos cuánto sale antes de empezar.",
+    "horarios": "Lunes a sábado de 8 a 20 h · Urgencias todos los días"
+  },
+  "contacto": { "whatsapp": "5491121761120" },
+  "mensaje_whatsapp": "Hola, vi la demo de Voltio Sur Electricidad y quiero una web así.",
+  "marca": {
+    "colores": { "primario": "#101c3d", "acento": "#ffc400", "fondo": "#ffffff", "texto": "#141a2b" },
+    "icono": "rayo"
+  },
+  "textos": {
+    "titulo": "¿Saltó la térmica? Lo resolvemos hoy",
+    "subtitulo": "Electricista en Zona Sur: elegí la falla, mirá el estimado y pedí la visita por WhatsApp.",
+    "cta": "Calcular mi arreglo",
+    "porque": [
+      { "icono": "escudo", "titulo": "Trabajo seguro", "texto": "Revisamos la instalación completa antes de dar por cerrado el arreglo." },
+      { "icono": "reloj", "titulo": "Horario que se cumple", "texto": "Coordinamos una franja y avisamos cuando vamos en camino." }
+    ],
+    "faq": [
+      { "q": "¿Atienden urgencias?", "a": "Sí. Marcá la opción de urgencia en el cotizador y escribinos: coordinamos para el mismo día según disponibilidad." },
+      { "q": "¿El precio estimado es final?", "a": "No. Es un rango orientativo; el precio final se confirma cuando vemos la falla, antes de empezar." },
+      { "q": "¿En qué zonas trabajan?", "a": "En la Zona Sur del Gran Buenos Aires. Contanos tu barrio y te confirmamos." }
+    ]
+  },
+  "servicios": [
+    { "icono": "rayo", "nombre": "Urgencias", "texto": "Cortes, cortocircuitos y térmicas que saltan." },
+    { "icono": "enchufe", "nombre": "Tomas y luminarias", "texto": "Instalación y reemplazo de puntos de luz y enchufes." },
+    { "icono": "herramienta", "nombre": "Tableros", "texto": "Armado, ordenamiento y disyuntores." }
+  ],
+  "herramienta": {
+    "tipo": "cotizador",
+    "titulo": "Cotizador de fallas",
+    "bajada": "Valores de ejemplo para esta demo.",
+    "recargo_urgencia": 30,
+    "fallas": [
+      { "nombre": "Salta la térmica o el disyuntor", "desde": 35000, "hasta": 60000 },
+      { "nombre": "Un sector se quedó sin luz", "desde": 40000, "hasta": 75000 },
+      { "nombre": "Cambiar o agregar un toma", "desde": 20000, "hasta": 35000 },
+      { "nombre": "Instalar luminarias", "desde": 25000, "hasta": 55000 },
+      { "nombre": "Renovar el tablero", "desde": 120000, "hasta": 260000 }
+    ]
+  }
+}

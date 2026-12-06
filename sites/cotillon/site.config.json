@@ -1,0 +1,45 @@
+{
+  "estado": "activo",
+  "modo": "demo",
+  "pack": "catalogo",
+  "negocio": {
+    "nombre": "Cotillón Pura Fiesta",
+    "rubro": "Cotillón y eventos",
+    "zona": "Lanús",
+    "descripcion": "Todo para cumpleaños, egresaditos y eventos. Decinos cuántos son y te armamos la lista.",
+    "horarios": "Lunes a sábado de 9 a 19:30 h"
+  },
+  "contacto": { "whatsapp": "5491121761120" },
+  "mensaje_whatsapp": "Hola, vi la demo de Cotillón Pura Fiesta y quiero una web así.",
+  "marca": {
+    "colores": { "primario": "#6d28d9", "acento": "#ff5c8a", "fondo": "#fffaff", "texto": "#241533" },
+    "icono": "fiesta"
+  },
+  "textos": {
+    "titulo": "Armá tu fiesta sin quedarte corto",
+    "subtitulo": "Poné la cantidad de invitados y te calculamos cuántos packs necesitás.",
+    "cta": "Armar mi lista",
+    "faq": [
+      { "q": "¿Puedo cambiar cantidades?", "a": "Sí. Mandanos la lista por WhatsApp y la ajustamos juntos." },
+      { "q": "¿Hacen combos temáticos?", "a": "Sí, contanos el tema y la fecha." },
+      { "q": "¿Con cuánta anticipación pido?", "a": "Lo ideal es una semana antes, sobre todo en diciembre." }
+    ]
+  },
+  "servicios": [
+    { "icono": "globo", "nombre": "Globos y arcos", "texto": "Inflados con helio y armado de arcos." },
+    { "icono": "torta", "nombre": "Repostería", "texto": "Velas, toppers y accesorios para la torta." },
+    { "icono": "caja", "nombre": "Combos por temática", "texto": "Vajilla y decoración que combinan." }
+  ],
+  "herramienta": {
+    "tipo": "armador",
+    "titulo": "Armador de lista por invitados",
+    "bajada": "Cantidades y precios de ejemplo para esta demo.",
+    "items": [
+      { "nombre": "vasos", "por_invitado": 3, "unidades_por_pack": 20, "precio_pack": 3200 },
+      { "nombre": "platos", "por_invitado": 2, "unidades_por_pack": 10, "precio_pack": 2900 },
+      { "nombre": "servilletas", "por_invitado": 4, "unidades_por_pack": 50, "precio_pack": 2100 },
+      { "nombre": "globos", "por_invitado": 2, "unidades_por_pack": 25, "precio_pack": 4500 },
+      { "nombre": "bolsitas sorpresa", "por_invitado": 1, "unidades_por_pack": 10, "precio_pack": 3800 }
+    ]
+  }
+}

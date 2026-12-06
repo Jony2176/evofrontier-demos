@@ -1,0 +1,45 @@
+{
+  "estado": "activo",
+  "modo": "demo",
+  "pack": "profesional",
+  "negocio": {
+    "nombre": "Alma Estética y Bienestar",
+    "rubro": "Centro de estética",
+    "zona": "Ramos Mejía",
+    "descripcion": "Tratamientos faciales, masajes y manos en un espacio tranquilo. Elegís día y horario y te confirmamos por WhatsApp.",
+    "horarios": "Martes a sábado de 10 a 19 h"
+  },
+  "contacto": { "whatsapp": "5491121761120" },
+  "mensaje_whatsapp": "Hola, vi la demo de Alma Estética y quiero una web así.",
+  "marca": {
+    "colores": { "primario": "#2f5d50", "acento": "#c9735a", "fondo": "#faf6f1", "texto": "#26312d" },
+    "icono": "hoja"
+  },
+  "textos": {
+    "titulo": "Un rato para vos, reservado en un minuto",
+    "subtitulo": "Elegí el tratamiento, el día y el horario. Sin llamadas ni mensajes ida y vuelta.",
+    "cta": "Pedir turno",
+    "titulo_servicios": "Tratamientos",
+    "faq": [
+      { "q": "¿El turno queda confirmado?", "a": "Se confirma cuando te respondemos por WhatsApp." },
+      { "q": "¿Puedo cambiar el horario?", "a": "Sí, avisanos con anticipación y lo reprogramamos." },
+      { "q": "¿Cómo se paga?", "a": "Efectivo, transferencia o Mercado Pago." }
+    ]
+  },
+  "servicios": [
+    { "icono": "gota", "nombre": "Limpieza facial", "texto": "Higiene profunda e hidratación." },
+    { "icono": "hoja", "nombre": "Masajes", "texto": "Descontracturantes y relajantes." },
+    { "icono": "estrella", "nombre": "Manos", "texto": "Esculpidas y semipermanente." }
+  ],
+  "herramienta": {
+    "tipo": "turnos",
+    "titulo": "Reservá tu turno",
+    "prestaciones": [
+      { "nombre": "Limpieza facial profunda", "minutos": 60 },
+      { "nombre": "Masaje descontracturante", "minutos": 45 },
+      { "nombre": "Semipermanente", "minutos": 50 }
+    ],
+    "dias": [2, 3, 4, 5, 6],
+    "horarios": ["10:00", "11:30", "14:00", "15:30", "17:00", "18:00"]
+  }
+}

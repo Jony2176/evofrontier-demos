@@ -1,0 +1,8 @@
+{
+  "name": "evofrontier-demos",
+  "private": true,
+  "type": "module",
+  "description": "Demos de Tu Página Lista: cada carpeta de sites/ se publica en GitHub Pages.",
+  "scripts": { "build": "node ci-build.mjs" },
+  "engines": { "node": ">=20" }
+}

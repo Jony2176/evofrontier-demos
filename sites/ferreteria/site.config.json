@@ -1,0 +1,49 @@
+{
+  "estado": "activo",
+  "modo": "demo",
+  "pack": "catalogo",
+  "negocio": {
+    "nombre": "Ferretería La Tuerca",
+    "rubro": "Ferretería y pinturería",
+    "zona": "Morón",
+    "descripcion": "Ferretería de barrio con herramientas, electricidad, pintura y sanitarios. Armá el pedido desde el celular y pasá a retirarlo.",
+    "horarios": "Lunes a viernes de 8:30 a 19 h · Sábados de 9 a 13 h"
+  },
+  "contacto": { "whatsapp": "5491121761120" },
+  "mensaje_whatsapp": "Hola, vi la demo de Ferretería La Tuerca y quiero una web así.",
+  "marca": {
+    "colores": { "primario": "#b8321f", "acento": "#1f2937", "fondo": "#fffdf9", "texto": "#201a17" },
+    "icono": "tornillo"
+  },
+  "textos": {
+    "titulo": "Tu pedido de ferretería, sin hacer fila",
+    "subtitulo": "Buscá, sumá al carrito y mandanos la lista lista por WhatsApp.",
+    "cta": "Ver catálogo",
+    "titulo_servicios": "Además",
+    "faq": [
+      { "q": "¿Hacen envíos?", "a": "Coordinamos envíos en la zona. Consultá el costo según tu dirección." },
+      { "q": "¿Qué medios de pago aceptan?", "a": "Efectivo, transferencia y Mercado Pago." },
+      { "q": "¿Los precios del catálogo están actualizados?", "a": "Los de esta demo son de ejemplo. En la web real los actualiza el comercio desde su planilla." }
+    ]
+  },
+  "servicios": [
+    { "icono": "pintura", "nombre": "Color a medida", "texto": "Preparamos el tono que necesitás." },
+    { "icono": "herramienta", "nombre": "Copias de llaves", "texto": "En el momento." },
+    { "icono": "camion", "nombre": "Envíos en la zona", "texto": "Para pedidos grandes o pesados." }
+  ],
+  "herramienta": {
+    "tipo": "catalogo",
+    "titulo": "Catálogo y pedido",
+    "bajada": "Precios de ejemplo para esta demo.",
+    "productos": [
+      { "nombre": "Taladro percutor 13 mm", "categoria": "Herramientas", "precio": 89900 },
+      { "nombre": "Set de destornilladores x6", "categoria": "Herramientas", "precio": 14500 },
+      { "nombre": "Cinta métrica 5 m", "categoria": "Herramientas", "precio": 6200 },
+      { "nombre": "Látex interior blanco 20 L", "categoria": "Pinturería", "precio": 72000 },
+      { "nombre": "Rodillo antigota 22 cm", "categoria": "Pinturería", "precio": 8900 },
+      { "nombre": "Cable unipolar 2,5 mm x 25 m", "categoria": "Electricidad", "precio": 27500 },
+      { "nombre": "Lámpara LED 9 W x4", "categoria": "Electricidad", "precio": 7800 },
+      { "nombre": "Flexible de agua 40 cm", "categoria": "Sanitarios", "precio": 4300 }
+    ]
+  }
+}
