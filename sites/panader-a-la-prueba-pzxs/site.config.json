@@ -1,0 +1,134 @@
+{
+  "estado": "activo",
+  "modo": "demo",
+  "pack": "catalogo",
+  "negocio": {
+    "nombre": "Panadería La Prueba",
+    "rubro": "Panadería",
+    "zona": "Vicente López",
+    "descripcion": "Pan recién horneado todos los días con ingredientes de primera calidad. Tradición y sabor en cada producto.",
+    "horarios": "Lunes a sábados de 7:00 a 20:00, domingos de 8:00 a 13:00"
+  },
+  "contacto": {
+    "whatsapp": "5491121761120"
+  },
+  "mensaje_whatsapp": "Hola, vi la demo de Panadería La Prueba y quiero una web así.",
+  "marca": {
+    "colores": {
+      "primario": "#D4A574",
+      "acento": "#8B4513",
+      "fondo": "#FFF8E7",
+      "texto": "#2C1810"
+    },
+    "icono": "hoja",
+    "logo": "assets/logo.jpg"
+  },
+  "textos": {
+    "titulo": "Pan recién horneado todos los días en Vicente López",
+    "subtitulo": "Calidad artesanal que se nota en cada bocado",
+    "cta": "Ver productos",
+    "titulo_servicios": "Lo que hacemos",
+    "faq": [
+      {
+        "q": "¿Hacen pan sin gluten?",
+        "a": "Sí, tenemos opciones sin gluten preparadas en sector separado para evitar contaminación cruzada."
+      },
+      {
+        "q": "¿Puedo encargar para eventos?",
+        "a": "Sí, con 48 horas de anticipación podés encargar cantidades grandes de cualquier producto."
+      },
+      {
+        "q": "¿Tienen delivery?",
+        "a": "Hacemos envíos en Vicente López y zonas cercanas. Consultanos por WhatsApp."
+      },
+      {
+        "q": "¿Qué formas de pago aceptan?",
+        "a": "Efectivo, transferencia, débito y todas las tarjetas de crédito."
+      }
+    ]
+  },
+  "servicios": [
+    {
+      "icono": "hoja",
+      "nombre": "Panadería artesanal",
+      "texto": "Pan francés, baguettes, ciabatta y variedades especiales horneadas en el día"
+    },
+    {
+      "icono": "torta",
+      "nombre": "Pastelería",
+      "texto": "Facturas, medialunas, tortas y productos dulces recién hechos"
+    },
+    {
+      "icono": "caja",
+      "nombre": "Productos sin TACC",
+      "texto": "Línea completa de panificados aptos para celíacos"
+    },
+    {
+      "icono": "camion",
+      "nombre": "Pedidos especiales",
+      "texto": "Encargos para eventos, cumpleaños y reuniones con anticipación"
+    }
+  ],
+  "herramienta": {
+    "tipo": "catalogo",
+    "titulo": "Nuestros productos",
+    "bajada": "Precios de ejemplo para esta demo. Consultá disponibilidad y precios actualizados por WhatsApp.",
+    "productos": [
+      {
+        "nombre": "Pan francés",
+        "categoria": "Panadería",
+        "precio": 800
+      },
+      {
+        "nombre": "Baguette",
+        "categoria": "Panadería",
+        "precio": 1200
+      },
+      {
+        "nombre": "Pan integral",
+        "categoria": "Panadería",
+        "precio": 1500
+      },
+      {
+        "nombre": "Ciabatta",
+        "categoria": "Panadería",
+        "precio": 1800
+      },
+      {
+        "nombre": "Medialunas de manteca x6",
+        "categoria": "Pastelería",
+        "precio": 2500
+      },
+      {
+        "nombre": "Facturas surtidas x6",
+        "categoria": "Pastelería",
+        "precio": 2800
+      },
+      {
+        "nombre": "Torta rogel",
+        "categoria": "Pastelería",
+        "precio": 8500
+      },
+      {
+        "nombre": "Lemon pie",
+        "categoria": "Pastelería",
+        "precio": 7000
+      },
+      {
+        "nombre": "Pan sin TACC",
+        "categoria": "Sin gluten",
+        "precio": 2200
+      },
+      {
+        "nombre": "Prepizza sin TACC",
+        "categoria": "Sin gluten",
+        "precio": 1800
+      },
+      {
+        "nombre": "Alfajores sin TACC x3",
+        "categoria": "Sin gluten",
+        "precio": 3500
+      }
+    ]
+  }
+}
