@@ -1,0 +1,139 @@
+{
+  "estado": "activo",
+  "modo": "demo",
+  "pack": "catalogo",
+  "negocio": {
+    "nombre": "Panadería Prueba Aprobación",
+    "rubro": "Panadería",
+    "zona": "Palermo, CABA",
+    "descripcion": "Panadería artesanal con productos recién horneados todos los días. Masa madre, medialunas y especialidades de la casa.",
+    "horarios": "Lunes a sábados de 7:00 a 20:00, domingos de 8:00 a 14:00"
+  },
+  "contacto": {
+    "whatsapp": "5491121761120"
+  },
+  "mensaje_whatsapp": "Hola, vi la demo de Panadería Prueba Aprobación y quiero una web así.",
+  "marca": {
+    "colores": {
+      "primario": "#D4A574",
+      "acento": "#8B4513",
+      "fondo": "#FFF8F0",
+      "texto": "#2C1810"
+    },
+    "icono": "hoja",
+    "logo": "assets/logo.jpg"
+  },
+  "textos": {
+    "titulo": "Pan artesanal recién horneado todos los días",
+    "subtitulo": "Elaborado con masa madre y los mejores ingredientes del barrio",
+    "cta": "Ver productos",
+    "titulo_servicios": "Lo que hacemos",
+    "faq": [
+      {
+        "q": "¿Hacen envíos a domicilio?",
+        "a": "Sí, hacemos envíos en Palermo y zonas cercanas. Consultanos por tu dirección."
+      },
+      {
+        "q": "¿Tienen opciones sin gluten?",
+        "a": "Tenemos una línea de productos aptos celíacos elaborados en sector separado."
+      },
+      {
+        "q": "¿Puedo encargar para eventos?",
+        "a": "Sí, tomamos pedidos especiales con 48hs de anticipación mínimo."
+      },
+      {
+        "q": "¿Qué formas de pago aceptan?",
+        "a": "Efectivo, transferencia, débito y crédito. También Mercado Pago."
+      }
+    ]
+  },
+  "servicios": [
+    {
+      "icono": "hoja",
+      "nombre": "Panadería artesanal",
+      "texto": "Pan de masa madre, baguettes, ciabatta y panes especiales horneados diariamente"
+    },
+    {
+      "icono": "estrella",
+      "nombre": "Medialunas y facturas",
+      "texto": "Medialunas de manteca y grasa, facturas dulces y saladas recién hechas"
+    },
+    {
+      "icono": "torta",
+      "nombre": "Pastelería",
+      "texto": "Tortas, tartas dulces y saladas, budines y especialidades de la casa"
+    },
+    {
+      "icono": "caja",
+      "nombre": "Productos sin gluten",
+      "texto": "Línea completa de panificados aptos celíacos con certificación"
+    }
+  ],
+  "herramienta": {
+    "tipo": "catalogo",
+    "titulo": "Nuestros productos",
+    "bajada": "Precios de ejemplo para esta demo. Consultá disponibilidad y precios actualizados por WhatsApp.",
+    "productos": [
+      {
+        "nombre": "Pan de masa madre",
+        "categoria": "Panes",
+        "precio": 2500
+      },
+      {
+        "nombre": "Baguette francesa",
+        "categoria": "Panes",
+        "precio": 1800
+      },
+      {
+        "nombre": "Pan integral con semillas",
+        "categoria": "Panes",
+        "precio": 2200
+      },
+      {
+        "nombre": "Medialunas de manteca x6",
+        "categoria": "Facturas",
+        "precio": 3000
+      },
+      {
+        "nombre": "Medialunas de grasa x6",
+        "categoria": "Facturas",
+        "precio": 2400
+      },
+      {
+        "nombre": "Vigilantes x6",
+        "categoria": "Facturas",
+        "precio": 2800
+      },
+      {
+        "nombre": "Torta rogel",
+        "categoria": "Pastelería",
+        "precio": 8500
+      },
+      {
+        "nombre": "Lemon pie",
+        "categoria": "Pastelería",
+        "precio": 7500
+      },
+      {
+        "nombre": "Tarta de jamón y queso",
+        "categoria": "Salado",
+        "precio": 6000
+      },
+      {
+        "nombre": "Empanadas x12",
+        "categoria": "Salado",
+        "precio": 7200
+      },
+      {
+        "nombre": "Pan sin gluten",
+        "categoria": "Sin TACC",
+        "precio": 3500
+      },
+      {
+        "nombre": "Medialunas sin gluten x6",
+        "categoria": "Sin TACC",
+        "precio": 4200
+      }
+    ]
+  }
+}
