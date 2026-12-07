@@ -15,7 +15,7 @@
   "mensaje_whatsapp": "Hola, vi la demo de Panadería Prueba Aprobación y quiero una web así.",
   "marca": {
     "colores": {
-      "primario": "#D4A574",
+      "primario": "#2D5016",
       "acento": "#8B4513",
       "fondo": "#FFF8F0",
       "texto": "#2C1810"
@@ -92,12 +92,12 @@
       {
         "nombre": "Medialunas de manteca x6",
         "categoria": "Facturas",
-        "precio": 3000
+        "precio": 3200
       },
       {
         "nombre": "Medialunas de grasa x6",
         "categoria": "Facturas",
-        "precio": 2400
+        "precio": 2600
       },
       {
         "nombre": "Vigilantes x6",
