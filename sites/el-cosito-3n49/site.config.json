@@ -1,0 +1,144 @@
+{
+  "estado": "activo",
+  "modo": "demo",
+  "pack": "catalogo",
+  "negocio": {
+    "nombre": "El Cosito",
+    "rubro": "Ferretería",
+    "zona": "San Isidro",
+    "descripcion": "Ferretería de barrio con todo lo que necesitás para tu casa, obra o taller. Atención personalizada y asesoramiento.",
+    "horarios": "Lunes a viernes 8 a 19hs, sábados 8 a 13hs"
+  },
+  "contacto": {
+    "whatsapp": "5491121761120"
+  },
+  "mensaje_whatsapp": "Hola, vi la demo de El Cosito y quiero una web así.",
+  "marca": {
+    "colores": {
+      "primario": "#D84315",
+      "acento": "#FFA726",
+      "fondo": "#FAFAFA",
+      "texto": "#212121"
+    },
+    "icono": "herramienta",
+    "logo": "assets/logo.jpg"
+  },
+  "textos": {
+    "titulo": "Todo lo que necesitás para tu proyecto, en un solo lugar",
+    "subtitulo": "Ferretería de barrio con stock permanente y precios justos",
+    "cta": "Ver productos",
+    "titulo_servicios": "Qué encontrás en El Cosito",
+    "faq": [
+      {
+        "q": "¿Hacen envíos a domicilio?",
+        "a": "Sí, hacemos envíos en San Isidro y zonas cercanas. Consultanos por tu dirección."
+      },
+      {
+        "q": "¿Tienen estacionamiento?",
+        "a": "Podés estacionar en la puerta para cargar materiales sin problema."
+      },
+      {
+        "q": "¿Aceptan tarjetas?",
+        "a": "Aceptamos efectivo, débito, crédito y transferencias."
+      },
+      {
+        "q": "¿Puedo pedir presupuesto antes de ir?",
+        "a": "Sí, mandanos la lista por WhatsApp y te armamos el presupuesto."
+      }
+    ]
+  },
+  "servicios": [
+    {
+      "icono": "herramienta",
+      "nombre": "Herramientas",
+      "texto": "Manuales y eléctricas de las mejores marcas para todo tipo de trabajo"
+    },
+    {
+      "icono": "tornillo",
+      "nombre": "Bulonería y fijaciones",
+      "texto": "Tornillos, tarugos, clavos, tuercas y todo tipo de fijaciones"
+    },
+    {
+      "icono": "pintura",
+      "nombre": "Pinturas y accesorios",
+      "texto": "Pinturas, pinceles, rodillos, cintas y todo para pintar"
+    },
+    {
+      "icono": "enchufe",
+      "nombre": "Electricidad",
+      "texto": "Cables, llaves, tomas, cajas, lámparas y materiales eléctricos"
+    },
+    {
+      "icono": "gota",
+      "nombre": "Plomería",
+      "texto": "Caños, conexiones, canillas, flexible y accesorios para agua"
+    }
+  ],
+  "herramienta": {
+    "tipo": "catalogo",
+    "titulo": "Nuestros productos",
+    "bajada": "Precios de ejemplo para esta demo. Consultá disponibilidad y precios actualizados por WhatsApp.",
+    "productos": [
+      {
+        "nombre": "Taladro percutor 13mm",
+        "categoria": "Herramientas",
+        "precio": 45000
+      },
+      {
+        "nombre": "Amoladora 4½ pulgadas",
+        "categoria": "Herramientas",
+        "precio": 38000
+      },
+      {
+        "nombre": "Juego de destornilladores 6 piezas",
+        "categoria": "Herramientas",
+        "precio": 8500
+      },
+      {
+        "nombre": "Pinza multiuso 8 pulgadas",
+        "categoria": "Herramientas",
+        "precio": 6200
+      },
+      {
+        "nombre": "Tornillos autoperforantes x100",
+        "categoria": "Bulonería",
+        "precio": 3500
+      },
+      {
+        "nombre": "Tarugos plásticos 8mm x100",
+        "categoria": "Bulonería",
+        "precio": 2800
+      },
+      {
+        "nombre": "Pintura látex interior 20 litros",
+        "categoria": "Pinturas",
+        "precio": 28000
+      },
+      {
+        "nombre": "Rodillo con mango 23cm",
+        "categoria": "Pinturas",
+        "precio": 4500
+      },
+      {
+        "nombre": "Cinta de papel 48mm x50m",
+        "categoria": "Pinturas",
+        "precio": 1800
+      },
+      {
+        "nombre": "Cable unipolar 2.5mm x100m",
+        "categoria": "Electricidad",
+        "precio": 52000
+      },
+      {
+        "nombre": "Llave de luz simple",
+        "categoria": "Electricidad",
+        "precio": 1200
+      },
+      {
+        "nombre": "Caño PVC 110mm x3m",
+        "categoria": "Plomería",
+        "precio": 8900
+      }
+    ]
+  }
+}
