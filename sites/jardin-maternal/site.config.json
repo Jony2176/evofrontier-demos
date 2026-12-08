@@ -1,0 +1,90 @@
+{
+  "estado": "activo",
+  "modo": "demo",
+  "pack": "profesional",
+  "negocio": {
+    "nombre": "Jardín Maternal Pequeños Pasos",
+    "rubro": "Jardín maternal y de infantes",
+    "zona": "Castelar",
+    "descripcion": "Sala de 45 días a 5 años, con juego, música y un equipo que acompaña a cada familia. Pedí tu visita y conocé el jardín.",
+    "horarios": "Lunes a viernes de 8 a 17 h"
+  },
+  "contacto": {
+    "whatsapp": "5491121761120"
+  },
+  "mensaje_whatsapp": "Hola, vi la demo de Jardín Maternal Pequeños Pasos y quiero una web así.",
+  "marca": {
+    "colores": {
+      "primario": "#2d6a8f",
+      "acento": "#f2a541",
+      "fondo": "#fffdf8",
+      "texto": "#1f2a33"
+    },
+    "icono": "hoja"
+  },
+  "textos": {
+    "titulo": "Un lugar cálido para sus primeros años",
+    "subtitulo": "Reservá una visita o una entrevista de inscripción. Te confirmamos por WhatsApp.",
+    "cta": "Pedir una visita",
+    "titulo_servicios": "Nuestras salas",
+    "faq": [
+      {
+        "q": "¿Desde qué edad reciben?",
+        "a": "Desde los 45 días hasta los 5 años. En esta demo los datos son de ejemplo."
+      },
+      {
+        "q": "¿Hay vacantes?",
+        "a": "Te lo confirmamos en la visita. Escribinos por WhatsApp y te contamos."
+      },
+      {
+        "q": "¿Cuál es el horario?",
+        "a": "Jornada simple y extendida, de lunes a viernes."
+      }
+    ]
+  },
+  "servicios": [
+    {
+      "icono": "hoja",
+      "nombre": "Sala de lactarios",
+      "texto": "Un espacio pensado para los más chiquitos."
+    },
+    {
+      "icono": "estrella",
+      "nombre": "Salas de 1 a 5 años",
+      "texto": "Juego, música y primeras experiencias de aprendizaje."
+    },
+    {
+      "icono": "chat",
+      "nombre": "Contacto con las familias",
+      "texto": "Novedades y fotos por un canal seguro."
+    }
+  ],
+  "herramienta": {
+    "tipo": "turnos",
+    "titulo": "Reservá tu visita",
+    "prestaciones": [
+      {
+        "nombre": "Visita al jardín",
+        "minutos": 30
+      },
+      {
+        "nombre": "Entrevista de inscripción",
+        "minutos": 30
+      }
+    ],
+    "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "horarios": [
+      "09:00",
+      "10:30",
+      "14:00",
+      "15:30"
+    ],
+    "etiqueta": "Qué querés reservar"
+  }
+}

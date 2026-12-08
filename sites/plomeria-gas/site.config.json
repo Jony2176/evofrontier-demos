@@ -1,0 +1,107 @@
+{
+  "estado": "activo",
+  "modo": "demo",
+  "pack": "profesional",
+  "negocio": {
+    "nombre": "Aguas del Oeste Plomería y Gas",
+    "rubro": "Plomería y gas matriculado",
+    "zona": "Zona Oeste GBA",
+    "descripcion": "Pérdidas, destapaciones, termotanques e instalaciones de gas para casas y departamentos. Te damos un rango de precio antes de ir.",
+    "horarios": "Lunes a sábado de 8 a 19 h · Urgencias todos los días"
+  },
+  "contacto": {
+    "whatsapp": "5491121761120"
+  },
+  "mensaje_whatsapp": "Hola, vi la demo de Aguas del Oeste Plomería y Gas y quiero una web así.",
+  "marca": {
+    "colores": {
+      "primario": "#0f3b5c",
+      "acento": "#f28c28",
+      "fondo": "#ffffff",
+      "texto": "#12212e"
+    },
+    "icono": "gota"
+  },
+  "textos": {
+    "titulo": "¿Pérdida de agua o de gas? Te ayudamos hoy",
+    "subtitulo": "Plomero y gasista en Zona Oeste: elegí el problema, mirá el estimado y pedí la visita por WhatsApp.",
+    "cta": "Calcular mi arreglo",
+    "titulo_servicios": "Qué arreglamos",
+    "porque": [
+      {
+        "icono": "escudo",
+        "titulo": "Trabajo seguro",
+        "texto": "Probamos la instalación antes de dar por cerrado el arreglo."
+      },
+      {
+        "icono": "reloj",
+        "titulo": "Horario que se cumple",
+        "texto": "Coordinamos una franja y avisamos cuando vamos en camino."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Atienden urgencias?",
+        "a": "Sí. Marcá la opción de urgencia en el cotizador y escribinos: coordinamos para el mismo día según disponibilidad."
+      },
+      {
+        "q": "¿El precio estimado es final?",
+        "a": "No. Es un rango orientativo; el valor final se confirma cuando vemos el problema, antes de empezar."
+      },
+      {
+        "q": "¿Trabajan con gas?",
+        "a": "Sí, con gasista matriculado. En esta demo los datos son de ejemplo."
+      }
+    ]
+  },
+  "servicios": [
+    {
+      "icono": "gota",
+      "nombre": "Plomería",
+      "texto": "Pérdidas, canillas, cañerías y destapaciones."
+    },
+    {
+      "icono": "tornillo",
+      "nombre": "Termotanques y calefones",
+      "texto": "Instalación, reparación y cambio."
+    },
+    {
+      "icono": "escudo",
+      "nombre": "Gas",
+      "texto": "Revisión de instalaciones y detección de pérdidas."
+    }
+  ],
+  "herramienta": {
+    "tipo": "cotizador",
+    "titulo": "Cotizador de arreglos",
+    "bajada": "Valores de ejemplo para esta demo.",
+    "recargo_urgencia": 30,
+    "fallas": [
+      {
+        "nombre": "Pérdida de agua en caño o canilla",
+        "desde": 40000,
+        "hasta": 80000
+      },
+      {
+        "nombre": "Destapación de cañería",
+        "desde": 45000,
+        "hasta": 90000
+      },
+      {
+        "nombre": "Cambiar mezclador o canilla",
+        "desde": 25000,
+        "hasta": 50000
+      },
+      {
+        "nombre": "Instalar o cambiar termotanque",
+        "desde": 60000,
+        "hasta": 110000
+      },
+      {
+        "nombre": "Revisión de instalación de gas",
+        "desde": 50000,
+        "hasta": 95000
+      }
+    ]
+  }
+}

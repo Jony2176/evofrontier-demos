@@ -1,0 +1,110 @@
+{
+  "estado": "activo",
+  "modo": "demo",
+  "pack": "catalogo",
+  "negocio": {
+    "nombre": "Distribuidora Pampa Norte",
+    "rubro": "Distribuidora mayorista",
+    "zona": "Tigre y zona norte",
+    "descripcion": "Almacén, limpieza y bebidas por bulto para kioscos, almacenes y comercios. Armá tu pedido y te lo entregamos.",
+    "horarios": "Lunes a viernes de 7 a 16 h"
+  },
+  "contacto": {
+    "whatsapp": "5491121761120"
+  },
+  "mensaje_whatsapp": "Hola, vi la demo de Distribuidora Pampa Norte y quiero una web así.",
+  "marca": {
+    "colores": {
+      "primario": "#14532d",
+      "acento": "#e07a1f",
+      "fondo": "#fbfbf7",
+      "texto": "#1a2420"
+    },
+    "icono": "camion"
+  },
+  "textos": {
+    "titulo": "Reponé tu comercio sin salir a buscar",
+    "subtitulo": "Elegí los bultos, sumalos al pedido y mandanos la lista por WhatsApp.",
+    "cta": "Armar mi pedido",
+    "titulo_servicios": "Cómo trabajamos",
+    "faq": [
+      {
+        "q": "¿Hay mínimo de compra?",
+        "a": "Sí. En esta demo el mínimo es de ejemplo; en la web real lo definís vos."
+      },
+      {
+        "q": "¿Hacen entregas?",
+        "a": "Sí, en la zona norte, según el día de ruta. Te confirmamos por WhatsApp."
+      },
+      {
+        "q": "¿Los precios son los reales?",
+        "a": "Los de esta demo son de ejemplo. En la web real nos pasás los cambios y los actualizamos nosotros."
+      }
+    ]
+  },
+  "servicios": [
+    {
+      "icono": "camion",
+      "nombre": "Entrega en tu comercio",
+      "texto": "Rutas fijas por zona."
+    },
+    {
+      "icono": "caja",
+      "nombre": "Venta por bulto",
+      "texto": "Precios mayoristas por caja o pack."
+    },
+    {
+      "icono": "chat",
+      "nombre": "Atención por WhatsApp",
+      "texto": "Tu vendedor responde en el día."
+    }
+  ],
+  "herramienta": {
+    "tipo": "catalogo",
+    "titulo": "Lista de precios y pedido",
+    "bajada": "Precios de ejemplo para esta demo.",
+    "descuento_transferencia": 5,
+    "productos": [
+      {
+        "nombre": "Aceite de girasol 900 ml (caja x12)",
+        "categoria": "Almacén",
+        "precio": 36000
+      },
+      {
+        "nombre": "Fideos secos 500 g (bulto x20)",
+        "categoria": "Almacén",
+        "precio": 24000
+      },
+      {
+        "nombre": "Arroz largo fino 1 kg (bulto x10)",
+        "categoria": "Almacén",
+        "precio": 19000
+      },
+      {
+        "nombre": "Yerba mate 1 kg (bulto x10)",
+        "categoria": "Almacén",
+        "precio": 52000
+      },
+      {
+        "nombre": "Lavandina 1 L (bulto x12)",
+        "categoria": "Limpieza",
+        "precio": 14000
+      },
+      {
+        "nombre": "Detergente 750 ml (caja x12)",
+        "categoria": "Limpieza",
+        "precio": 21000
+      },
+      {
+        "nombre": "Gaseosa 2,25 L (pack x6)",
+        "categoria": "Bebidas",
+        "precio": 18000
+      },
+      {
+        "nombre": "Agua mineral 2 L (pack x6)",
+        "categoria": "Bebidas",
+        "precio": 9000
+      }
+    ]
+  }
+}

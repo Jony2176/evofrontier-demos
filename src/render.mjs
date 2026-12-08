@@ -112,7 +112,7 @@ function toolMarkup(tool) {
 </div>`;
   }
   return `<div class="tarjeta formulario">
-  <label>Tratamiento<select id="tur-prestacion">${options(tool.prestaciones)}</select></label>
+  <label>${esc(tool.etiqueta ?? "Tratamiento")}<select id="tur-prestacion">${options(tool.prestaciones)}</select></label>
   <label>Día<input id="tur-dia" type="date"></label>
   <fieldset><legend>Horario preferido</legend><div class="chips" id="tur-horarios"></div></fieldset>
   <label>Tu nombre<input id="tur-nombre" autocomplete="name"></label>

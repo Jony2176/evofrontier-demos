@@ -1,0 +1,94 @@
+{
+  "estado": "activo",
+  "modo": "demo",
+  "pack": "profesional",
+  "negocio": {
+    "nombre": "Estudio Contable Ríos y Asociados",
+    "rubro": "Estudio contable",
+    "zona": "CABA y GBA",
+    "descripcion": "Monotributo, Ganancias, sueldos y alta de empresas. Te decimos cuánto sale antes de empezar, sin sorpresas.",
+    "horarios": "Lunes a viernes de 9 a 18 h"
+  },
+  "contacto": {
+    "whatsapp": "5491121761120"
+  },
+  "mensaje_whatsapp": "Hola, vi la demo de Estudio Contable Ríos y Asociados y quiero una web así.",
+  "marca": {
+    "colores": {
+      "primario": "#1b3a34",
+      "acento": "#c8a24a",
+      "fondo": "#ffffff",
+      "texto": "#17211e"
+    },
+    "icono": "escudo"
+  },
+  "textos": {
+    "titulo": "Tus impuestos al día, sin vueltas",
+    "subtitulo": "Elegí el trámite que necesitás, mirá el estimado y consultanos por WhatsApp.",
+    "cta": "Calcular mi trámite",
+    "titulo_servicios": "En qué te ayudamos",
+    "faq": [
+      {
+        "q": "¿El valor del cotizador es final?",
+        "a": "No. Es un rango orientativo; el honorario final se confirma después de revisar tu situación."
+      },
+      {
+        "q": "¿Atienden en forma remota?",
+        "a": "Sí. Trabajamos por WhatsApp y videollamada, y nos pasás la documentación por mail."
+      },
+      {
+        "q": "¿Se atiende a monotributistas?",
+        "a": "Sí, desde la inscripción hasta la recategorización. En esta demo los datos son de ejemplo."
+      }
+    ]
+  },
+  "servicios": [
+    {
+      "icono": "escudo",
+      "nombre": "Monotributo",
+      "texto": "Alta, categoría y recategorizaciones."
+    },
+    {
+      "icono": "caja",
+      "nombre": "Empresas y sociedades",
+      "texto": "Alta, balances y presentaciones."
+    },
+    {
+      "icono": "chat",
+      "nombre": "Consultas",
+      "texto": "Respuestas claras sobre impuestos y facturación."
+    }
+  ],
+  "herramienta": {
+    "tipo": "cotizador",
+    "titulo": "Cotizador de trámites",
+    "bajada": "Honorarios de ejemplo para esta demo.",
+    "fallas": [
+      {
+        "nombre": "Alta de monotributo",
+        "desde": 30000,
+        "hasta": 50000
+      },
+      {
+        "nombre": "Recategorización de monotributo",
+        "desde": 20000,
+        "hasta": 35000
+      },
+      {
+        "nombre": "Declaración de Ganancias",
+        "desde": 60000,
+        "hasta": 120000
+      },
+      {
+        "nombre": "Alta de empresa (SAS)",
+        "desde": 250000,
+        "hasta": 450000
+      },
+      {
+        "nombre": "Liquidación de sueldos mensual",
+        "desde": 35000,
+        "hasta": 90000
+      }
+    ]
+  }
+}

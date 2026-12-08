@@ -1,0 +1,119 @@
+{
+  "estado": "activo",
+  "modo": "demo",
+  "pack": "catalogo",
+  "negocio": {
+    "nombre": "Pizzería La Esquina",
+    "rubro": "Pizzería y empanadas",
+    "zona": "Haedo",
+    "descripcion": "Pizzas a la piedra y empanadas caseras. Armá tu pedido desde el celular y retiralo o pedí el envío.",
+    "horarios": "Martes a domingo de 19 a 24 h"
+  },
+  "contacto": {
+    "whatsapp": "5491121761120"
+  },
+  "mensaje_whatsapp": "Hola, vi la demo de Pizzería La Esquina y quiero una web así.",
+  "marca": {
+    "colores": {
+      "primario": "#8c1d18",
+      "acento": "#f2b134",
+      "fondo": "#fffaf3",
+      "texto": "#2a1a14"
+    },
+    "icono": "fiesta"
+  },
+  "textos": {
+    "titulo": "La pizza de la noche, pedida en un minuto",
+    "subtitulo": "Elegí tus pizzas y empanadas, sumalas al carrito y mandanos el pedido por WhatsApp.",
+    "cta": "Ver la carta",
+    "titulo_servicios": "Además",
+    "faq": [
+      {
+        "q": "¿Hacen envíos?",
+        "a": "Sí, en la zona. El costo depende de la dirección y te lo confirmamos por WhatsApp."
+      },
+      {
+        "q": "¿Cuánto tardan?",
+        "a": "Entre 35 y 50 minutos, según el día. Los viernes y sábados puede demorar un poco más."
+      },
+      {
+        "q": "¿Los precios son los reales?",
+        "a": "Los de esta demo son de ejemplo. En la web real nos pasás los cambios por WhatsApp y los actualizamos nosotros."
+      }
+    ]
+  },
+  "servicios": [
+    {
+      "icono": "fiesta",
+      "nombre": "Pizzas a la piedra",
+      "texto": "Masa de 24 horas y mozzarella de verdad."
+    },
+    {
+      "icono": "caja",
+      "nombre": "Empanadas",
+      "texto": "Carne cortada a cuchillo, pollo, jamón y queso."
+    },
+    {
+      "icono": "camion",
+      "nombre": "Envíos en la zona",
+      "texto": "Para pedidos de dos o más pizzas."
+    }
+  ],
+  "herramienta": {
+    "tipo": "catalogo",
+    "titulo": "Carta y pedido",
+    "bajada": "Precios de ejemplo para esta demo.",
+    "productos": [
+      {
+        "nombre": "Muzzarella",
+        "categoria": "Pizzas",
+        "precio": 12000
+      },
+      {
+        "nombre": "Fugazzeta",
+        "categoria": "Pizzas",
+        "precio": 14500
+      },
+      {
+        "nombre": "Napolitana",
+        "categoria": "Pizzas",
+        "precio": 14000
+      },
+      {
+        "nombre": "Especial de jamón y morrones",
+        "categoria": "Pizzas",
+        "precio": 16000
+      },
+      {
+        "nombre": "Empanada de carne",
+        "categoria": "Empanadas",
+        "precio": 1900
+      },
+      {
+        "nombre": "Empanada de jamón y queso",
+        "categoria": "Empanadas",
+        "precio": 1800
+      },
+      {
+        "nombre": "Docena de empanadas surtidas",
+        "categoria": "Empanadas",
+        "precio": 22000
+      },
+      {
+        "nombre": "Gaseosa 1,5 L",
+        "categoria": "Bebidas",
+        "precio": 3500
+      },
+      {
+        "nombre": "Cerveza 1 L",
+        "categoria": "Bebidas",
+        "precio": 4500
+      },
+      {
+        "nombre": "Flan con dulce de leche",
+        "categoria": "Postres",
+        "precio": 4500
+      }
+    ]
+  }
+}

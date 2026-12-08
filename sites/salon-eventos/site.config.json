@@ -1,0 +1,93 @@
+{
+  "estado": "activo",
+  "modo": "demo",
+  "pack": "profesional",
+  "negocio": {
+    "nombre": "Salón Los Aromos",
+    "rubro": "Salón de eventos",
+    "zona": "Ituzaingó",
+    "descripcion": "Salón para cumpleaños, casamientos y fiestas de empresa. Reservá una visita y te mostramos el lugar sin compromiso.",
+    "horarios": "Lunes a sábado de 10 a 19 h"
+  },
+  "contacto": {
+    "whatsapp": "5491121761120"
+  },
+  "mensaje_whatsapp": "Hola, vi la demo de Salón Los Aromos y quiero una web así.",
+  "marca": {
+    "colores": {
+      "primario": "#3b2a57",
+      "acento": "#d4a64a",
+      "fondo": "#fbf8f3",
+      "texto": "#241a33"
+    },
+    "icono": "estrella"
+  },
+  "textos": {
+    "titulo": "Tu fiesta, en un salón que ya está listo",
+    "subtitulo": "Elegí un día y un horario para conocer el salón. Te confirmamos por WhatsApp.",
+    "cta": "Reservar una visita",
+    "titulo_servicios": "Qué festejamos",
+    "faq": [
+      {
+        "q": "¿Cuántas personas entran?",
+        "a": "Hasta 120 sentadas. En esta demo los datos son de ejemplo."
+      },
+      {
+        "q": "¿La visita tiene costo?",
+        "a": "No, es sin compromiso. Te mostramos el salón y te pasamos el presupuesto."
+      },
+      {
+        "q": "¿Cómo se reserva la fecha?",
+        "a": "Con una seña. Te explicamos los pasos por WhatsApp."
+      }
+    ]
+  },
+  "servicios": [
+    {
+      "icono": "fiesta",
+      "nombre": "Cumpleaños y 15",
+      "texto": "Salón, mesas, sonido y luces incluidos."
+    },
+    {
+      "icono": "estrella",
+      "nombre": "Casamientos",
+      "texto": "Ceremonia civil y recepción en el mismo lugar."
+    },
+    {
+      "icono": "caja",
+      "nombre": "Eventos de empresa",
+      "texto": "Capacitaciones, cierres de año y presentaciones."
+    }
+  ],
+  "herramienta": {
+    "tipo": "turnos",
+    "titulo": "Reservá tu visita",
+    "prestaciones": [
+      {
+        "nombre": "Visita al salón",
+        "minutos": 30
+      },
+      {
+        "nombre": "Presupuesto de tu fiesta",
+        "minutos": 45
+      }
+    ],
+    "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "horarios": [
+      "10:00",
+      "11:30",
+      "14:00",
+      "15:30",
+      "17:00",
+      "18:00"
+    ],
+    "etiqueta": "Qué querés reservar"
+  }
+}
